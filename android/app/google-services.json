@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "692544211923",
+    "project_id": "vibesync-743d5",
+    "storage_bucket": "vibesync-743d5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692544211923:android:3b7001da0a61b585ad3d26",
+        "android_client_info": {
+          "package_name": "com.vibesync.moodplayer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMFo4l8NRTBvSiZV9Cm-Sx61Men6NKdXY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
